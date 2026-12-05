@@ -18,101 +18,6 @@ pub fn print_banner() {
     println!();
 }
 
-/// Print a summary of organization results (or dry-run preview).
-pub fn print_organize_summary(result: &crate::organizer::OrganizeResult, dry_run: bool) {
-    if dry_run && !result.planned_moves.is_empty() {
-        println!();
-        println!("{}", "Dry-Run Preview".cyan().bold());
-        println!("{}", "─".repeat(36).truecolor(100, 149, 237));
-        for (src, dst) in &result.planned_moves {
-            println!(
-                "  {} {} {}",
-                src.display().to_string().truecolor(100, 149, 237),
-                "->".cyan(),
-                dst.display().to_string().cyan()
-            );
-        }
-    }
-
-    println!();
-    let title = if dry_run {
-        "Dry-Run Summary"
-    } else {
-        "Organization Summary"
-    };
-    println!("{}", title.cyan().bold());
-    println!("{}", "─".repeat(36).truecolor(100, 149, 237));
-    println!(
-        "  {:<22} {}",
-        "Files scanned:",
-        result.total_scanned.to_string().cyan().bold()
-    );
-    println!(
-        "  {:<22} {}",
-        if dry_run {
-            "Files to organize:"
-        } else {
-            "Files organized:"
-        },
-        result.organized_count.to_string().cyan().bold()
-    );
-    println!(
-        "  {:<22} {}",
-        "Files skipped:",
-        result.skipped_count.to_string().truecolor(100, 149, 237)
-    );
-    println!(
-        "  {:<22} {}",
-        "Categories created:",
-        result.categories_created.to_string().truecolor(100, 149, 237)
-    );
-    println!(
-        "  {:<22} {}",
-        "Total size:",
-        format_bytes(result.total_size).cyan()
-    );
-    println!("  {:<22} {:.2?}", "Time taken:", result.duration);
-    println!();
-}
-
-/// Print transaction history.
-pub fn print_history(store: &crate::history::HistoryStore) {
-    println!();
-    println!("{}", "Organization History".cyan().bold());
-    println!("{}", "─".repeat(36).truecolor(100, 149, 237));
-    if store.operations.is_empty() {
-        println!("  No operations recorded yet.");
-        println!();
-        return;
-    }
-
-    for op in store.operations.iter().rev() {
-        println!(
-            "  {}  {}  ({} files)  {}",
-            op.id.cyan().bold(),
-            op.timestamp.format("%Y-%m-%d %H:%M:%S UTC").to_string().truecolor(100, 149, 237),
-            op.moves.len(),
-            op.target_dir.display()
-        );
-    }
-    println!();
-}
-
-/// Print current configuration.
-pub fn print_config(cfg: &crate::config::Config) {
-    println!();
-    println!("{}", "CLUSTR Configuration".cyan().bold());
-    println!("{}", "─".repeat(36).truecolor(100, 149, 237));
-    println!("  {:<20} {}", "Skip hidden:", cfg.skip_hidden);
-    println!("  {:<20} {}", "Follow symlinks:", cfg.follow_symlinks);
-    println!(
-        "  {:<20} {}",
-        "Custom categories:",
-        cfg.custom_categories.len()
-    );
-    println!();
-}
-
 /// Print an informational status message in muted blue.
 pub fn print_info(msg: &str) {
     println!("{} {}", "●".cyan(), msg.truecolor(100, 149, 237));
@@ -142,7 +47,7 @@ pub fn format_bytes(bytes: u64) -> String {
 }
 
 /// Print a summary of scan results.
-pub fn print_scan_summary(result: &crate::scanner::ScanResult) {
+pub fn print_scan_summary(result: &clustr::scanner::ScanResult) {
     println!();
     println!("{}", "Scan Summary".cyan().bold());
     println!("{}", "─".repeat(36).truecolor(100, 149, 237));
@@ -161,11 +66,7 @@ pub fn print_scan_summary(result: &crate::scanner::ScanResult) {
         "Total size:",
         format_bytes(result.total_size).cyan()
     );
-    println!(
-        "  {:<18} {:.2?}",
-        "Time taken:",
-        result.duration
-    );
+    println!("  {:<18} {:.2?}", "Time taken:", result.duration);
 
     if !result.category_counts.is_empty() {
         println!();
@@ -183,7 +84,7 @@ pub fn print_scan_summary(result: &crate::scanner::ScanResult) {
 }
 
 /// Print a summary of organization results (or dry-run preview).
-pub fn print_organize_summary(result: &crate::organizer::OrganizeResult, dry_run: bool) {
+pub fn print_organize_summary(result: &clustr::organizer::OrganizeResult, dry_run: bool) {
     if dry_run && !result.planned_moves.is_empty() {
         println!();
         println!("{}", "Dry-Run Preview".cyan().bold());
@@ -240,7 +141,7 @@ pub fn print_organize_summary(result: &crate::organizer::OrganizeResult, dry_run
 }
 
 /// Print transaction history.
-pub fn print_history(store: &crate::history::HistoryStore) {
+pub fn print_history(store: &clustr::history::HistoryStore) {
     println!();
     println!("{}", "Organization History".cyan().bold());
     println!("{}", "─".repeat(36).truecolor(100, 149, 237));
@@ -254,7 +155,10 @@ pub fn print_history(store: &crate::history::HistoryStore) {
         println!(
             "  {}  {}  ({} files)  {}",
             op.id.cyan().bold(),
-            op.timestamp.format("%Y-%m-%d %H:%M:%S UTC").to_string().truecolor(100, 149, 237),
+            op.timestamp
+                .format("%Y-%m-%d %H:%M:%S UTC")
+                .to_string()
+                .truecolor(100, 149, 237),
             op.moves.len(),
             op.target_dir.display()
         );
@@ -263,7 +167,7 @@ pub fn print_history(store: &crate::history::HistoryStore) {
 }
 
 /// Print current configuration.
-pub fn print_config(cfg: &crate::config::Config) {
+pub fn print_config(cfg: &clustr::config::Config) {
     println!();
     println!("{}", "CLUSTR Configuration".cyan().bold());
     println!("{}", "─".repeat(36).truecolor(100, 149, 237));
