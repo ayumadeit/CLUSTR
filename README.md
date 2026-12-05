@@ -68,7 +68,11 @@ clustr config
 
 ## Screenshots
 
-_Add terminal screenshots or asciinema recordings here._
+![CLUSTR Organize](assets/screenshots/ss-organize.jpg)
+
+![CLUSTR Dry Run](assets/screenshots/ss-dry-run.jpg)
+
+![CLUSTR Complete](assets/screenshots/ss-complete.jpg)
 
 ## Architecture Overview
 
