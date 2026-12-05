@@ -24,8 +24,8 @@ CLUSTR is a lightweight, fast, intelligent file organization CLI written in Rust
 ## Installation
 
 ```bash
-git clone <your-repo-url>
-cd clustr
+git clone https://github.com/ayumadeit/CLUSTR.git
+cd CLUSTR
 cargo install --path .
 ```
 
@@ -97,6 +97,13 @@ src/
 2. Create a feature branch.
 3. Run `cargo test` to verify all unit and integration tests pass.
 4. Open a pull request.
+
+## Support & Author
+
+If you find **CLUSTR** useful, please consider starring the repository on GitHub:
+[Star ayumadeit/CLUSTR on GitHub](https://github.com/ayumadeit/CLUSTR)
+
+**Creator**: Ayush — [Connect on LinkedIn](https://www.linkedin.com/in/ayush-linke)
 
 ## License
 
