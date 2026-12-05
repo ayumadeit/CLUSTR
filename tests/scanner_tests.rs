@@ -26,9 +26,13 @@ fn test_scan_recursive_and_hidden_skip() {
 
     let mut f1 = File::create(dir.path().join("photo.jpg")).unwrap();
     f1.write_all(b"12345").unwrap();
+    f1.flush().unwrap();
+    drop(f1);
 
     let mut f2 = File::create(sub.join("notes.txt")).unwrap();
     f2.write_all(b"abcdef").unwrap();
+    f2.flush().unwrap();
+    drop(f2);
 
     File::create(dir.path().join(".hidden")).unwrap();
 
