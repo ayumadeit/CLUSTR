@@ -1,0 +1,52 @@
+name: Release CLUSTR
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    strategy:
+      matrix:
+        include:
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            asset_name: clustr-windows-x86_64.exe
+            bin_path: target/release/clustr.exe
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            asset_name: clustr-linux-x86_64
+            bin_path: target/release/clustr
+          - os: macos-latest
+            target: aarch64-apple-darwin
+            asset_name: clustr-macos-arm64
+            bin_path: target/release/clustr
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Run tests
+        run: cargo test
+
+      - name: Build release binary
+        run: cargo build --release
+
+      - name: Prepare release asset
+        shell: bash
+        run: cp "${{ matrix.bin_path }}" "${{ matrix.asset_name }}"
+
+      - name: Upload to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ matrix.asset_name }}
+          generate_release_notes: true
