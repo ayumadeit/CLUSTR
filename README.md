@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="CLUSTR Logo" width="280" />
+</p>
+
 # CLUSTR
 
 **Your files. In their place.**
