@@ -67,10 +67,8 @@ pub fn safe_move(src: &Path, dst: &Path) -> Result<()> {
         Ok(()) => Ok(()),
         Err(err) => {
             // Cross-filesystem move fallback: copy first, then remove original only if copy succeeds.
-            if err.kind() == std::io::ErrorKind::CrossesDevices
-                || err.raw_os_error() == Some(17) // EXDEV on Unix
-                || err.raw_os_error() == Some(18)
-            {
+            // EXDEV is 18 on Linux/macOS and ERROR_NOT_SAME_DEVICE is 17 on Windows.
+            if err.raw_os_error() == Some(17) || err.raw_os_error() == Some(18) {
                 fs::copy(src, dst)?;
                 fs::remove_file(src)?;
                 Ok(())
