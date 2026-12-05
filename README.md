@@ -103,7 +103,7 @@ src/
 If you find **CLUSTR** useful, please consider starring the repository on GitHub:
 [Star ayumadeit/CLUSTR on GitHub](https://github.com/ayumadeit/CLUSTR)
 
-**Creator**: Ayush — [Connect on LinkedIn](https://www.linkedin.com/in/ayush-linke)
+**Creator**: Ayush Anand — [Connect on LinkedIn](https://www.linkedin.com/in/ayush-linked/)
 
 ## License
 
