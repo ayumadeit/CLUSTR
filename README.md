@@ -6,7 +6,7 @@
 
 **Your files. In their place.**
 
-CLUSTR is a lightweight, fast, intelligent file organization CLI written in Rust. It helps you clean up messy directories by automatically scanning, categorizing, and organizing files into structured folders—safely and reversibly.
+CLUSTR is a lightweight, fast, intelligent file organization tool written in Rust. It works as **both a fast CLI and a modern Desktop App** (React + TypeScript + Tauri v2-ready), helping you clean up messy directories by automatically scanning, categorizing, and organizing files into structured folders—safely and reversibly.
 
 ## Features
 
@@ -67,6 +67,20 @@ clustr config
 | `clustr config` | Display current CLUSTR configuration |
 
 ## Screenshots
+
+### Desktop App UI
+
+![CLUSTR Desktop Overview](assets/screenshots/desktop-overview.png)
+
+![CLUSTR Desktop Organizer](assets/screenshots/desktop-organizer.png)
+
+![CLUSTR Desktop Categories](assets/screenshots/desktop-categories.png)
+
+![CLUSTR Desktop Activity History](assets/screenshots/desktop-history.png)
+
+![CLUSTR Desktop Settings](assets/screenshots/desktop-settings.png)
+
+### CLI
 
 ![CLUSTR Organize](assets/screenshots/ss-organize.jpg)
 
