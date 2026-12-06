@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy — CLUSTR</title>
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="CLUSTR Logo" />
+        <span>CLUSTR</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="docs.html">Docs</a>
+        <a href="changelog.html">Releases</a>
+        <a href="privacy.html" class="active">Privacy</a>
+        <a href="https://github.com/ayumadeit/CLUSTR" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ayush-linked/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="badge">Privacy &amp; Security</div>
+        <h1 style="text-align: left; font-size: clamp(1.9rem, 4vw, 2.8rem);">Your files never leave your device.</h1>
+        <p class="section-sub">CLUSTR is designed from the ground up to respect your privacy and data ownership.</p>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-tag">100% Local</div>
+            <h3>Runs Completely Offline</h3>
+            <p>All scanning, categorization, and file moves happen locally on your machine. CLUSTR never uploads files, filenames, or folder paths anywhere.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Zero Telemetry</div>
+            <h3>No Tracking or Analytics</h3>
+            <p>CLUSTR collects zero usage analytics, crash reports, or personal identifiers. There are no background network calls.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Metadata Only</div>
+            <h3>Local History Storage</h3>
+            <p>Undo history and settings are stored locally in <code>~/.clustr/</code> on your own disk so you stay in full control.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">File Safety</div>
+            <h3>Never Deletes Files</h3>
+            <p>CLUSTR only moves files into category folders, skips hidden files and symlinks by default, and never overwrites existing files.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Open Source</div>
+            <h3>Fully Auditable Code</h3>
+            <p>Every line of the Rust CLI and Desktop UI is open source under the MIT License on GitHub for anyone to inspect.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Reversible</div>
+            <h3>Dry-Run &amp; Undo</h3>
+            <p>Preview every move with <code>--dry-run</code> before touching disk, and reverse operations anytime with <code>clustr undo</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      CLUSTR is an independent open-source project · MIT License · © ayumadeit
+    </div>
+  </footer>
+</body>
+</html>
