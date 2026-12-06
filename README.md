@@ -10,7 +10,6 @@
   <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/BUILT%20WITH-RUST-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Built with Rust" /></a>
   <a href="https://github.com/ayumadeit/CLUSTR/releases/tag/v0.1.0"><img src="https://img.shields.io/github/v/release/ayumadeit/CLUSTR?style=for-the-badge&color=F97316" alt="Release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-1E293B?style=for-the-badge" alt="MIT License" /></a>
-  <a href="https://github.com/ayumadeit/CLUSTR/stargazers"><img src="https://img.shields.io/github/stars/ayumadeit/CLUSTR?style=for-the-badge&color=F97316" alt="GitHub Stars" /></a>
 </p>
 
 **Your files. In their place.**
