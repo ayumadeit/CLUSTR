@@ -4,6 +4,15 @@
 
 # CLUSTR
 
+<p align="center">
+  <a href="https://goclustr.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-GOCLUSTR.VERCEL.APP-F97316?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
+  <a href="https://goclustr.vercel.app/"><img src="https://img.shields.io/badge/DEPLOYED%20ON-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Deployed on Vercel" /></a>
+  <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/BUILT%20WITH-RUST-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Built with Rust" /></a>
+  <a href="https://github.com/ayumadeit/CLUSTR/releases/tag/v0.1.0"><img src="https://img.shields.io/github/v/release/ayumadeit/CLUSTR?style=for-the-badge&color=F97316" alt="Release" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-1E293B?style=for-the-badge" alt="MIT License" /></a>
+  <a href="https://github.com/ayumadeit/CLUSTR/stargazers"><img src="https://img.shields.io/github/stars/ayumadeit/CLUSTR?style=for-the-badge&color=F97316" alt="GitHub Stars" /></a>
+</p>
+
 **Your files. In their place.**
 
 CLUSTR is a lightweight, fast, intelligent file organization tool written in Rust. It works as **both a fast CLI and a modern Desktop App** (React + TypeScript + Tauri v2-ready), helping you clean up messy directories by automatically scanning, categorizing, and organizing files into structured folders—safely and reversibly.
