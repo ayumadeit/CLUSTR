@@ -2,11 +2,7 @@
   <img src="assets/logo.png" alt="CLUSTR Logo" width="280" />
 </p>
 
-<h1 align="center">CLUSTR</h1>
-
-<p align="center">
-  <strong>Your files. In their place.</strong>
-</p>
+# CLUSTR
 
 <p align="center">
   <a href="https://goclustr.vercel.app/"><img src="https://img.shields.io/badge/WEBSITE-GOCLUSTR.VERCEL.APP-F97316?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
@@ -15,6 +11,8 @@
   <a href="https://github.com/ayumadeit/CLUSTR/releases/tag/v0.1.0"><img src="https://img.shields.io/github/v/release/ayumadeit/CLUSTR?style=for-the-badge&color=F97316" alt="Release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-1E293B?style=for-the-badge" alt="MIT License" /></a>
 </p>
+
+**Your files. In their place.**
 
 CLUSTR is a lightweight, fast, intelligent file organization tool written in Rust. It works as **both a fast CLI and a modern Desktop App** (React + TypeScript + Tauri v2-ready), helping you clean up messy directories by automatically scanning, categorizing, and organizing files into structured folders—safely and reversibly.
 
@@ -32,12 +30,6 @@ CLUSTR is a lightweight, fast, intelligent file organization tool written in Rus
 - [Rust](https://www.rust-lang.org/tools/install) (stable toolchain, 1.75+ recommended)
 
 ## Installation
-
-### Pre-built Binaries
-
-Download the latest release for **Windows**, **Linux**, or **macOS** from [GitHub Releases](https://github.com/ayumadeit/CLUSTR/releases/tag/v0.1.0).
-
-### Build from Source
 
 ```bash
 git clone https://github.com/ayumadeit/CLUSTR.git
@@ -119,8 +111,6 @@ src/
   config.rs       # User configuration (~/.clustr/config.json)
   display.rs      # Branding, progress bars, and formatted summaries
   error.rs        # Domain-specific error types
-frontend/         # React + TypeScript + Tailwind Desktop UI (Tauri v2-ready)
-website/          # Public landing page (hosted on Vercel)
 ```
 
 ## Contributing
