@@ -121,4 +121,4 @@ If you find **CLUSTR** useful, please consider starring the repository on GitHub
 
 ## License
 
-MIT
+MIT © ayumadeit
