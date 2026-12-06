@@ -111,6 +111,75 @@
 
     <section>
       <div class="container">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-sub">Three safe steps from cluttered folder to clean workspace.</p>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-tag">Step 01</div>
+            <h3>Scan</h3>
+            <p>Run <code>clustr scan</code> or pick a folder in the Desktop UI to inspect file counts, sizes, and types.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Step 02</div>
+            <h3>Preview</h3>
+            <p>Use <code>--dry-run</code> to see every planned destination before a single file is moved.</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Step 03</div>
+            <h3>Organize &amp; Undo</h3>
+            <p>Files move into clean category folders. Need to revert? Run <code>clustr undo</code> anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Supported Categories</h2>
+        <p class="section-sub">Automatic extension-based sorting out of the box.</p>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-tag">Media</div>
+            <h3>Images, Videos &amp; Audio</h3>
+            <p><strong>Images:</strong> jpg, jpeg, png, gif, svg, webp, bmp<br/><strong>Videos:</strong> mp4, mkv, mov, avi, webm<br/><strong>Audio:</strong> mp3, wav, flac, aac, ogg</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Work</div>
+            <h3>Documents &amp; Code</h3>
+            <p><strong>Documents:</strong> pdf, doc, docx, txt, md, ppt, pptx, xls, xlsx<br/><strong>Code:</strong> rs, py, js, ts, html, css, cpp, c, java, go</p>
+          </div>
+          <div class="card">
+            <div class="card-tag">Bundles</div>
+            <h3>Archives &amp; Others</h3>
+            <p><strong>Archives:</strong> zip, rar, 7z, tar, gz<br/><strong>Others:</strong> Any remaining or extensionless files</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">FAQ</h2>
+        <p class="section-sub">Common questions about file safety.</p>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Does CLUSTR ever delete files?</h3>
+            <p>No. CLUSTR only moves files into category folders and never deletes original user files.</p>
+          </div>
+          <div class="card">
+            <h3>What if duplicate filenames exist?</h3>
+            <p>Existing files are never overwritten—CLUSTR automatically appends a counter like <code>file (1).pdf</code>.</p>
+          </div>
+          <div class="card">
+            <h3>Can I undo an organization?</h3>
+            <p>Yes. Every run is logged to <code>~/.clustr/history.json</code> and can be reversed safely with <code>clustr undo</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
         <div class="creator-box">
           <div>
             <h2 class="section-title" style="margin-bottom: 4px;">Built by Ayush Anand</h2>
